@@ -8,9 +8,14 @@ The objective of this ICP is to familiarize oneself with information Retrieval t
 _**- Installing pyspark, importing all libraries needed for my task and creating 5 seperate text files and uploading into google colab**_
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/importing%20textfiles.png)
 - _**Finding the top 10 TF-IDF words from our text files**_
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/tokenization.png)
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/top10.png)
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/ngrams%20top10.1.png)
 
 _**- Applying Lemmatization and then Finding the top10 TF-IDF words from our text files**_
-
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/top10%20lemma.png)
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization.png)
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization%20final.png)
 _**Finding the top10 TF-IDF for the ngram based output**_
 **D)VIDEO LINK**
 **E)CONCLUSION**
