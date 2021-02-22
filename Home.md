@@ -41,7 +41,7 @@ COSINE SIMILARITY
 **D)VIDEO LINK**
 **E)CONCLUSION**
 After finding the TF-IDF top 10 words based on the criteria cited above, i noticed that there isn't much difference in the words as well as when i was calculating the word2vec or words with higher cosine similarity.
-    i) WHAT I LEARNED IN THIS ICP
+  **  i) WHAT I LEARNED IN THIS ICP**
 I learned how TF which stands for Term Frequency and IDF which stands for Inverse Document Frequency, The term frequency count is compared to an inverse document frequency count and this ICP helped me learn how to calculate the TF-IDF of a text. Moreso, i learned how to find the words with higher cosine similarity in a text with NLP, without NLP, applying Lemmatization and using ngrams
-    ii) CHALLENGES FACED IN THIS ICP
-
+   ** ii) CHALLENGES FACED IN THIS ICP**
+i faced challenges at the level of understanding what was required in part 2 of the ICP, but after more research and studying i figured it out
