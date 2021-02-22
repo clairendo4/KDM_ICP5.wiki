@@ -6,7 +6,7 @@ The objective of this ICP is to familiarize oneself with information Retrieval t
 
 **C)DESIGN AND IMPLEMENTATION**
 _**- Installing pyspark, importing all libraries needed for my task and creating 5 seperate text files and uploading into google colab**_
-
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/importing%20textfiles.png)
 - _**Finding the top 10 TF-IDF words from our text files**_
 
 _**- Applying Lemmatization and then Finding the top10 TF-IDF words from our text files**_
