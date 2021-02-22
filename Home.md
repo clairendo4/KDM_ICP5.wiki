@@ -35,6 +35,9 @@ _**Finding the top10 TF-IDF for the ngram based output**_
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/try%20with%20ngrams2.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/try%20with%20ngrams%20result.png}
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/try%20with%20ngrams%20result2.png)
+COSINE SIMILARITY
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/cosine%20similarity.png)
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/cosine%20similarity%202.png)
 **D)VIDEO LINK**
 **E)CONCLUSION**
 After finding the TF-IDF top 10 words based on the criteria cited above, i noticed that there isn't much difference in the words as well as when i was calculating the word2vec or words with higher cosine similarity.
