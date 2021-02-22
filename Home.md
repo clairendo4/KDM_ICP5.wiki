@@ -15,10 +15,30 @@ _**- Installing pyspark, importing all libraries needed for my task and creating
 _**- Applying Lemmatization and then Finding the top10 TF-IDF words from our text files**_
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/top10%20lemma.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization.png)
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization2.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization%20final.png)
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization%203.png)
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization%203.1.png)
 _**Finding the top10 TF-IDF for the ngram based output**_
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/ngrams%20top10.png)
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/ngrams%20top10.1.png)
+**2) Write a simple spark program to read a dataset and find the W2V similar words (words with higher cosine similarity) for the Top10 TF-IDF Words**
+**a.Try without NLP**
+
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/w2v%20without%20NLP.png)
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/w2v%20without%20NLP%20result.png)
+**b.Try with Lemmatization**
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/try%20with%20lemmatization.png)
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/try%20with%20lemmatization2.png)
+**c.Try with NGrams**
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/try%20with%20ngrams.png)
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/try%20with%20ngrams2.png)
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/try%20with%20ngrams%20result.png}
+![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/try%20with%20ngrams%20result2.png)
 **D)VIDEO LINK**
 **E)CONCLUSION**
+After finding the TF-IDF top 10 words based on the criteria cited above, i noticed that there isn't much difference in the words as well as when i was calculating the word2vec or words with higher cosine similarity.
     i) WHAT I LEARNED IN THIS ICP
+I learned how TF which stands for Term Frequency and IDF which stands for Inverse Document Frequency, The term frequency count is compared to an inverse document frequency count and this ICP helped me learn how to calculate the TF-IDF of a text. Moreso, i learned how to find the words with higher cosine similarity in a text with NLP, without NLP, applying Lemmatization and using ngrams
     ii) CHALLENGES FACED IN THIS ICP
 
