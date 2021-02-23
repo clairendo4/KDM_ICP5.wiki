@@ -6,20 +6,25 @@ The objective of this ICP is to familiarize oneself with information Retrieval t
 
 **C)DESIGN AND IMPLEMENTATION**
 _**- Installing pyspark, importing all libraries needed for my task and creating 5 seperate text files and uploading into google colab**_
+I created 5 text files and uploaded them into my google colab which made it easier for me to read
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/importing%20textfiles.png)
 - _**Finding the top 10 TF-IDF words from our text files**_
+i apply tokenization on my text to get the tokens
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/tokenization.png)
+Calculating the top TF-IDF words for my input above
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/top10.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/ngrams%20top10.1.png)
 
 _**- Applying Lemmatization and then Finding the top10 TF-IDF words from our text files**_
-for this task, i read my textfiles using spark and created a dataframe where i later obtained the lemmas for the words and found the TFIDF
-**SCREENSHOTS**
+for this task, i read my text files using spark and created a dataframe where i later obtained the lemmas for the words using wordnet lematizer and nltk library/ Then i was able to compute and found the TFIDF
+**SCREENSHOTS FOR ABOVE EXPLANATION**
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/top10%20lemma.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization2.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization%20final.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization%203.png)
+
+showing the top 10 TF-IDF words for the lemmatized results
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization%203.1.png)
 _**Finding the top10 TF-IDF for the ngram based output**_
 I applied ngram on my text and calculated the TF and IDF 
@@ -27,7 +32,7 @@ I applied ngram on my text and calculated the TF and IDF
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/ngrams%20top10.1.png)
 **2) Write a simple spark program to read a dataset and find the W2V similar words (words with higher cosine similarity) for the Top10 TF-IDF Words**
 **a.Try without NLP**
-Here, i will find the W2V for the top 10 TF-IDF without using NLP
+Here, i will find the W2V for the top 10 TF-IDF without using NLP by importing my textfile, importing my libraries and then calculating the TF-IDF
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/w2v%20without%20NLP.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/w2v%20without%20NLP%20result.png)
 **b.Try with Lemmatization**
