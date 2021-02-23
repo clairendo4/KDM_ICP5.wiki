@@ -13,6 +13,8 @@ _**- Installing pyspark, importing all libraries needed for my task and creating
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/ngrams%20top10.1.png)
 
 _**- Applying Lemmatization and then Finding the top10 TF-IDF words from our text files**_
+for this task, i read my textfiles using spark and created a dataframe where i later obtained the lemmas for the words and found the TFIDF
+**SCREENSHOTS**
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/top10%20lemma.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization2.png)
@@ -20,22 +22,26 @@ _**- Applying Lemmatization and then Finding the top10 TF-IDF words from our tex
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization%203.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/lemmatization%203.1.png)
 _**Finding the top10 TF-IDF for the ngram based output**_
+I applied ngram on my text and calculated the TF and IDF 
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/ngrams%20top10.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/ngrams%20top10.1.png)
 **2) Write a simple spark program to read a dataset and find the W2V similar words (words with higher cosine similarity) for the Top10 TF-IDF Words**
 **a.Try without NLP**
-
+Here, i will find the W2V for the top 10 TF-IDF without using NLP
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/w2v%20without%20NLP.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/w2v%20without%20NLP%20result.png)
 **b.Try with Lemmatization**
+Here i will find the W2V for the top 10 TF-IDF after applying lemmatization
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/try%20with%20lemmatization.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/try%20with%20lemmatization2.png)
 **c.Try with NGrams**
+Here, i will find the w2v for the top 10 TF-IDF after applying ngram on the text
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/try%20with%20ngrams.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/try%20with%20ngrams2.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/try%20with%20ngrams%20result.png}
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/try%20with%20ngrams%20result2.png)
 COSINE SIMILARITY
+From the screenshots below, you can see the words with higher cosine similarity and their synonyms as well as similarity score
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/cosine%20similarity.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/cosine%20similarity%202.png)
 **D)VIDEO LINK**
