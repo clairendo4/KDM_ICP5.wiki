@@ -39,6 +39,7 @@ COSINE SIMILARITY
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/cosine%20similarity.png)
 ![](https://github.com/clairendo4/KDM_ICP5/blob/main/SCREENSHOTS/cosine%20similarity%202.png)
 **D)VIDEO LINK**
+![](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ff3509df-64d9-4327-9e99-acd701887419)
 **E)CONCLUSION**
 After finding the TF-IDF top 10 words based on the criteria cited above, i noticed that there isn't much difference in the words as well as when i was calculating the word2vec or words with higher cosine similarity.
   **  i) WHAT I LEARNED IN THIS ICP**
